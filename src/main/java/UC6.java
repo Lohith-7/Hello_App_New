@@ -1,0 +1,16 @@
+public class UC6 {
+    public static void main(String[] args){
+        String greeting;
+        if(args.length > 0){
+            StringBuilder nameBuilder = new StringBuilder();
+            for(String name: args){
+                nameBuilder.append(name).append(", ");
+            }
+            String names = nameBuilder.substring(0, nameBuilder.length()-2);
+            greeting = "Hello, " + names + "!";
+        } else {
+            greeting = "Hello, World!";
+        }
+        System.out.println(greeting);
+    }
+}
